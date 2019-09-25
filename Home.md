@@ -5,7 +5,7 @@ Welcome to the SimpleRes wiki!
 ## Sprint 1 planning meeting
 
 ### **Goal:**
-Create master for repository, implement the log-in feature, set up the user interface, create Java classes for reservations/waitlists and for tables, figure out best database.
+Create master for repository, implement the log-in feature, set up the user interface, create Java classes for reservations/waitlists and for tables, figure out best database implementation.
 
 ### **Estimated man-hours to be spent on sprint 1:** 
 
@@ -15,17 +15,19 @@ Create master for repository, implement the log-in feature, set up the user inte
 
 ### **Stories to be completed:**
 
-Story #1: Create master file, basic project template and upload to repository
+Story #1 (Bella): Create master file, basic project template and upload to repository
 
-Story #2: Implement the passcode log-in feature
+Story #2 (Hadi): Implement the passcode log-in feature
 
-Story #3: User interface - tables
+Story #3 (Michael): User interface - tables
 
-Story #4: Table class
+Story #4 (Michael): Table class
 
-Story #5: User interface - reservation and waitlist
+Story #5 (Bella): User interface - reservation and waitlist
 
-Story #6: Reservation and waitlist class
+Story #6 (Fernando): Reservation and waitlist class
+
+Story #7 (Fernando): Research best implementation for database
 
 ### **Breakdown of each story:**
 
@@ -55,6 +57,11 @@ Story #6: Reservation and waitlist class
 ##### * **Task #**
 
 #### **Story #6: Reservation and waitlist class**
+
+##### * **Task #**
+##### * **Task #**
+
+#### **Story #7: Research best implementation for database**
 
 ##### * **Task #**
 ##### * **Task #**

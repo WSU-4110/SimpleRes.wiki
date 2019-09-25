@@ -4,11 +4,20 @@ Welcome to the SimpleRes wiki!
 
 ## Sprint 1 planning meeting
 
-### **Goal:** :)
+### **Goal:**
+Create master for repository, implement the log-in feature, set up the user interface, create Java classes for reservations/waitlists and for tables, figure out best database.
+
+### **Estimated man-hours to be spent on sprint 1:** 
+
+8 hours per person, per week * 2 weeks = 16hrs per person
+
+64 total hours
 
 ### **Stories to be completed:**
 
-### **Estimated man-hours to be spent on sprint 1:** 64 hours
+S#1: Create master file, basic project template and upload to repository
+
+S#2: Implement the passcode
 
 ### **Breakdown of each story:**
 

@@ -15,13 +15,46 @@ Create master for repository, implement the log-in feature, set up the user inte
 
 ### **Stories to be completed:**
 
-S#1: Create master file, basic project template and upload to repository
+Story #1: Create master file, basic project template and upload to repository
 
-S#2: Implement the passcode
+Story #2: Implement the passcode log-in feature
+
+Story #3: User interface - tables
+
+Story #4: Table class
+
+Story #5: User interface - reservation and waitlist
+
+Story #6: Reservation and waitlist class
 
 ### **Breakdown of each story:**
 
-#### **Story title**
+#### **Story #1: Create master file, basic project template and upload to repository**
+
+##### * **Task #**
+##### * **Task #**
+
+#### **Story #2: Implement the passcode log-in feature**
+
+##### * **Task #**
+##### * **Task #**
+
+#### **Story #3: User interface - tables**
+
+##### * **Task #**
+##### * **Task #**
+
+#### **Story #4: Table class**
+
+##### * **Task #**
+##### * **Task #**
+
+#### **Story #5: User interface - reservation and waitlist**
+
+##### * **Task #**
+##### * **Task #**
+
+#### **Story #6: Reservation and waitlist class**
 
 ##### * **Task #**
 ##### * **Task #**

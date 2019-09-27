@@ -78,9 +78,9 @@ Style side panel, get it set up to work as scrolling list for added reservations
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
 | Bella | Story 1 - task 1 | 2 hours | 2 hours |
-| Bella | Story 1 - task 2 | 3 hours | ? hours |
-| Bella | Story 1 - task 3 | 1 hours | ? hours |
-| Bella | Story 1 - task 4 | 4 hours | ? hours |
+| Bella | Story 1 - task 2 | 3 hours | 3 hours |
+| Bella | Story 1 - task 3 | 1 hours | 1 hours |
+| Bella | Story 1 - task 4 | 4 hours | 4 hours |
 | Bella | Story 5 - task 1 | 3 hours | ? hours |
 | Bella | Story 5 - task 2 | 3 hours | ? hours |
 | Michael | T A S K # | 3 hours | 3 hours |

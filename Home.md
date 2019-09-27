@@ -63,6 +63,8 @@ Begin implementation of the mock-up of the main user interface by creating the e
 Create button in nav bar that will be used to create reservations and waitlist parties, calendar, cover count
 ##### * **Task 2**
 Style side panel, get it set up to work as scrolling list for added reservations and waitlist parties with distinct "waitlist" and "reservation" headers
+##### * **Task 3**
+Create graphic logo for software for main login page, and to be displayed in nav bar
 
 #### **Story #6: Reservation and waitlist class**
 
@@ -80,9 +82,10 @@ Style side panel, get it set up to work as scrolling list for added reservations
 | Bella | Story 1 - task 1 | 2 hours | 2 hours |
 | Bella | Story 1 - task 2 | 3 hours | 3 hours |
 | Bella | Story 1 - task 3 | 1 hours | 1 hours |
-| Bella | Story 1 - task 4 | 4 hours | 4 hours |
+| Bella | Story 1 - task 4 | 3 hours | 3 hours |
 | Bella | Story 5 - task 1 | 3 hours | ? hours |
 | Bella | Story 5 - task 2 | 3 hours | ? hours |
+| Bella | Story 5 - task 3 | 1 hours | ? hours |
 | Michael | T A S K # | 3 hours | 3 hours |
 | Fernando | T A S K # | 3 hours | 3 hours |
 | Hadi | T A S K # | 3 hours | 3 hours |

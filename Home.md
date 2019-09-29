@@ -49,13 +49,22 @@ Begin implementation of the mock-up of the main user interface by creating the e
 
 #### **Story #3: User interface - tables**
 
-##### * **Task #**
-##### * **Task #**
+##### * **Task 1** 
+Create buttons for each table that can be interacted with on the main interface
+##### * **Task 2**
+Add a popup menu to each button to allow for status changes on each table
+##### * **Task 3**
+Create the drawable files to set the color of the table based on status chosen
 
 #### **Story #4: Table class**
 
-##### * **Task #**
-##### * **Task #**
+##### * **Task 1**
+Create a class for the tables with the variables for table status, table number and the table name(The group name) and create a constructor for each table 
+##### * **Task 2**
+implement methods to get and set the different variables of the table class
+##### * **Task 3**
+Implement the class into the main interface so that it will modify the variables of the table class based on the status chosen
+
 
 #### **Story #5: User interface - reservation and waitlist**
 
@@ -86,6 +95,11 @@ Create graphic logo for software for main login page, and to be displayed in nav
 | Bella | Story 5 - task 1 | 3 hours | ? hours |
 | Bella | Story 5 - task 2 | 3 hours | ? hours |
 | Bella | Story 5 - task 3 | 1 hours | ? hours |
-| Michael | T A S K # | 3 hours | 3 hours |
+| Michael | Story 3 - task 1 | 2 hours | 2 hours |
+| Michael | Story 3 - task 2 | 2 hours | 3 hours |
+| Michael | Story 3 - task 3 | 3 hours | 3 hours |
+| Michael | Story 4 - task 1 | 1 hours | 1 hours |
+| Michael | Story 4 - task 2 | 1 hours | 1 hours |
+| Michael | Story 4 - task 3 | 2 hours | 3 hours |
 | Fernando | T A S K # | 3 hours | 3 hours |
 | Hadi | T A S K # | 3 hours | 3 hours |

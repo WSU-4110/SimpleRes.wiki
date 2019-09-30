@@ -110,6 +110,6 @@ Create Connection Class with jbdc driver
 | Fernando | Story 6 - task 1  | 4 hours | 4 hours |
 | Fernando | Story 6 - task 2  | 4 hours | ? hours |
 | Fernando | Story 6 - task 3  | 8 hours | ? hours |
-| Fernando | Story 7 - task 1  | 8 hours | ? hours |
+| Fernando | Story 7 - task 1  | 8 hours | 3 hours |
 | Fernando | Story 7 - task 2  | 4 hours | ? hours |
 | Hadi | T A S K # | 3 hours | 3 hours |

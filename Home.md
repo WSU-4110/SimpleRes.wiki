@@ -77,13 +77,19 @@ Create graphic logo for software for main login page, and to be displayed in nav
 
 #### **Story #6: Reservation and waitlist class**
 
-##### * **Task #**
-##### * **Task #**
+##### * **Task 1**
+Create a Waitlist Class
+##### * **Task 2**
+Implement a format method in order to sort by time
+##### * **Task 3**
+Implement database (SQLite) entry and retrieval method for class
 
 #### **Story #7: Research/begin implementing the best implementation for database for this application**
 
-##### * **Task #**
-##### * **Task #**
+##### * **Task 1**
+Create an SQLite database to store and sort data from the application
+##### * **Task 2**
+Create Connection Class with jbdc driver
 
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
@@ -101,5 +107,9 @@ Create graphic logo for software for main login page, and to be displayed in nav
 | Michael | Story 4 - task 1 | 1 hours | 1 hours |
 | Michael | Story 4 - task 2 | 1 hours | 1 hours |
 | Michael | Story 4 - task 3 | 2 hours | 3 hours |
-| Fernando | T A S K # | 3 hours | 3 hours |
+| Fernando | Story 6 - task 1  | 4 hours | 4 hours |
+| Fernando | Story 6 - task 2  | 4 hours | ? hours |
+| Fernando | Story 6 - task 3  | 8 hours | ? hours |
+| Fernando | Story 7 - task 1  | 8 hours | ? hours |
+| Fernando | Story 7 - task 2  | 4 hours | ? hours |
 | Hadi | T A S K # | 3 hours | 3 hours |

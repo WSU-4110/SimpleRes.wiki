@@ -89,7 +89,7 @@ Implement database (SQLite) entry and retrieval method for class
 ##### * **Task 1**
 Create an SQLite database to store and sort data from the application
 ##### * **Task 2**
-Create Connection Class with jbdc driver
+Create Connection Class with ~~jbdc driver~~ SQLiteDatabase packages
 
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
@@ -108,8 +108,8 @@ Create Connection Class with jbdc driver
 | Michael | Story 4 - task 2 | 1 hours | 1 hours |
 | Michael | Story 4 - task 3 | 2 hours | 3 hours |
 | Fernando | Story 6 - task 1  | 4 hours | 4 hours |
-| Fernando | Story 6 - task 2  | 4 hours | ? hours |
-| Fernando | Story 6 - task 3  | 8 hours | ? hours |
-| Fernando | Story 7 - task 1  | 8 hours | 3 hours |
-| Fernando | Story 7 - task 2  | 4 hours | ? hours |
+| Fernando | Story 6 - task 2  | 4 hours | 4 hours |
+| Fernando | Story 6 - task 3  | 8 hours | 8 hours |
+| Fernando | Story 7 - task 1  | 8 hours | 8 hours |
+| Fernando | Story 7 - task 2  | 4 hours | 2 hours |
 | Hadi | T A S K # | 3 hours | 3 hours |

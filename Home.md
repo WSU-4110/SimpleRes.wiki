@@ -44,9 +44,12 @@ Begin implementation of the mock-up of the main user interface by creating the e
 
 #### **Story #2: Implement the passcode log-in feature**
 
-##### * **Task #**
-##### * **Task #**
-
+##### * **Task 1**
+Create the Splash Activity that will check if there is a password stored already.
+##### * **Task 2**
+Create the Create a password page that will let the user create a password.
+##### * **Task 3**
+Create the Password login page that will let you enter a password to go to the Main page.
 #### **Story #3: User interface - tables**
 
 ##### * **Task 1** 

@@ -49,7 +49,7 @@ Create the Splash Activity that will check if there is a password stored already
 ##### * **Task 2**
 Create the Create a password page that will let the user create a password.
 ##### * **Task 3**
-Create the Password login page that will let you enter a password to go to the Main page.
+Create the Password login page that will let you enter a password to go to the main page.
 #### **Story #3: User interface - tables**
 
 ##### * **Task 1** 
@@ -115,4 +115,6 @@ Create Connection Class with ~~jbdc driver~~ SQLiteDatabase packages
 | Fernando | Story 6 - task 3  | 8 hours | 8 hours |
 | Fernando | Story 7 - task 1  | 8 hours | 8 hours |
 | Fernando | Story 7 - task 2  | 4 hours | 2 hours |
-| Hadi | T A S K # | 3 hours | 3 hours |
+| Hadi | Story 1 - task 1 | 3 hours | 1 hour |
+| Hadi | Story 1 - task 2 | 3 hours | 5 hours |
+| Hadi | Story 1 - task 3 | 3 hours | 2 hours |

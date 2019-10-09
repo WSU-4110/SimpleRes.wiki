@@ -13,8 +13,9 @@ Create master for repository, implement the log-in feature, set up the user inte
 
 ### **Meetings:**
 
-- Daily "SCRUM meetings" over chat were held to maintain progress / active communication
-- In-person meetings:
+Daily "SCRUM meetings" over chat were held to maintain progress / active communication
+In-person meetings:
+
 | Date of Meeting | Attendees | Relevant notes |
 | --- | --- | --- |
 | 9/25 | Hadi, Michael, Fernando, Bella | Discussed goals, stories for sprint, assigned stories |

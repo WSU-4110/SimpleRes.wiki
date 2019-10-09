@@ -23,10 +23,7 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 
 | Date of Meeting | Attendees | Relevant notes |
 | --- | --- | --- |
-| 10/9 | Hadi, Michael, Fernando, Bella | Discussed goals, stories for sprint, assigned stories |
-| ?? | Hadi, Michael, Fernando, Bella | Progress check-in |
-| ?? | Hadi, Michael, Fernando, Bella | Finalized demo |
-
+| 10/9 | Hadi, Michael, Fernando, Bella | Discussed goals for sprint 2, stories for sprint 2, assigned stories to be completed |
 
 ### **Estimated man-hours to be spent on sprint 1:** 
 
@@ -40,7 +37,7 @@ Story #1 (Bella): Create pop-up for creating reservation and waitlist parties
 
 Story #2 (person): Take user input and create a reservation or waitlist object
 
-Story #3 (person): Convert side bar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs, shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!"
+Story #3 (person): Convert side bar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs [as shown in mock-up in the product backlog], shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!"
 
 Story #4 (person): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time
 

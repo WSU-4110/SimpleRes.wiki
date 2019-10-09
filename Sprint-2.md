@@ -35,6 +35,7 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 Below is a list of assumptions that will be used for the restaurant this application is designed for:
 * Restaurant is only open for dinner service, 7 days a week Monday-Sunday
 * Business hours are: 4pm-10pm (reservations only allowed until 9pm)
+* Restaurant allows reservations up to one month in advance
 
 ### **Stories to be completed:**
 

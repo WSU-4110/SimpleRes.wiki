@@ -31,6 +31,11 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 
 64 total hours
 
+### **Relevant information:**
+Below is a list of assumptions that will be used for the restaurant this application is designed for:
+* Restaurant is only open for dinner service, 7 days a week Monday-Sunday
+* Business hours are: 4pm-10pm (reservations only allowed until 9pm)
+
 ### **Stories to be completed:**
 
 Story #1 (Bella): Create pop-up for creating reservation and waitlist parties

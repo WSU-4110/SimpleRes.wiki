@@ -20,6 +20,7 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 | 9/25 | Hadi, Michael, Fernando, Bella | Discussed goals, stories for sprint, assigned stories |
 | 10/1 | Hadi, Michael, Fernando, Bella | Progress check-in |
 | 10/8 | Hadi, Michael, Fernando, Bella | Finalized demo |
+| 10/9 | Hadi, Michael, Fernando, Bella | Sprint retrospective - Everything 100% completed! |
 
 
 

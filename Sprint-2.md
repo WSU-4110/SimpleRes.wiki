@@ -17,6 +17,17 @@ add pop-up when parties are clicked on list to either "seat", "cancel", "view", 
 <br/>
 ensure all reservation and waitlist data is stored in local storage, and is saved upon app closure and reopening. <br/>
 
+### **Meetings:**
+
+In-person meetings - Daily " SCRUM meetings" over chat were held to maintain progress / active communication
+
+| Date of Meeting | Attendees | Relevant notes |
+| --- | --- | --- |
+| 10/9 | Hadi, Michael, Fernando, Bella | Discussed goal stories for sprint, assigned stories |
+| ?? | Hadi, Michael, Fernando, Bella | Progress check-in |
+| ?? | Hadi, Michael, Fernando, Bella | Finalized demo |
+
+
 ### **Estimated man-hours to be spent on sprint 1:** 
 
 8 hours per person, per week * 2 weeks = 16hrs per person

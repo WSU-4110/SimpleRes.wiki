@@ -41,23 +41,23 @@ Below is a list of assumptions that will be used for the restaurant this applica
 
 Story #1 (Bella): Create pop-up for creating reservation and waitlist parties
 
-Story #2 (person): Take user input and create a reservation or waitlist object
+Story #2 (Fernando): Take user input and create a reservation or waitlist object
 
-Story #3 (person): Convert side bar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs [as shown in mock-up in the product backlog], shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!"
+Story #3 (Hadi): Convert side bar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs [as shown in mock-up in the product backlog], shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")
 
-Story #4 (person): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time
+Story #4 (Hadi): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time
 
 Story #5 (Bella): Pop-up menu when parties are clicked -> seat, cancel, view options
 
-Story #6 (person): Seat option - assign party to a table from the list / removes from list and database
+Story #6 (Michael): Seat option - assign party to a table from the list / removes from list and database
 
-Story #7 (person): Cancel option - removes party from list and database
+Story #7 (Michael/Fernando): Cancel option - removes party from list and database
 
 Story #8 (Bella): View option - shows party info with edit button to change the information
 
 Story #9 (Bella): Implement edit button (within view option)
 
-Story #10 (Person): Ensure all reservation and waitlist data is stored in local storage, and is saved upon app closure and reopening  
+Story #10 (Fernando): Ensure all reservation and waitlist data is stored in local storage, and is saved upon app closure and reopening  
 
 
 ### **Breakdown of each story:**

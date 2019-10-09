@@ -11,6 +11,18 @@ Create master for repository, implement the log-in feature, set up the user inte
 
 64 total hours
 
+### **Meetings:**
+
+In-person meetings - Daily " SCRUM meetings" over chat were held to maintain progress / active communication
+
+| Date of Meeting | Attendees | Relevant notes |
+| --- | --- | --- |
+| 9/25 | Hadi, Michael, Fernando, Bella | Discussed goal stories for sprint, assigned stories |
+| 10/1 | Hadi, Michael, Fernando, Bella | Progress check-in |
+| 10/8 | Hadi, Michael, Fernando, Bella | Finalized demo |
+
+
+
 ### **Stories to be completed:**
 
 Story #1 (Bella): Create master file, basic project template and upload to repository

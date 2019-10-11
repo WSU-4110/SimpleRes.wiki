@@ -25,7 +25,7 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 | --- | --- | --- |
 | 10/9 | Hadi, Michael, Fernando, Bella | Discussed goals for sprint 2, stories for sprint 2, assigned stories to be completed |
 
-### **Estimated man-hours to be spent on sprint 1:** 
+### **Estimated man-hours to be spent on sprint 2:** 
 
 8 hours per person, per week * 2 weeks = 16hrs per person
 
@@ -62,11 +62,32 @@ Story #10 (Fernando): Ensure all reservation and waitlist data is stored in loca
 
 ### **Breakdown of each story:**
 
-#### **Story #: **
+#### **Story #1: Create pop-up for creating reservation and waitlist parties **
 
-##### * **Task #**
+##### * **Task 1**
+Create a pop-up when the user selects the existing "create new" button within the top-bar of the main interface, asking the user to select if they wish to make a reservation or add a party to the waitlist
 
+##### * **Task 2**
+A) If the user selects 'reservation', then a pop-up window will appear where the user enters in the relevant/required information for the reservation:
+* Guest name
+* Guest phone number
+* Time of reservation (between 4pm-9pm)
+* Date of reservation (up to one month in advance)
+* (Optional) Notes or special requests
+
+B) Include 'X' button in upper-right corner if user wishes to cancel creating the reservation 
+
+##### * **Task 3**
+A) If the user selects 'waitlist', then a pop-up window will appear where the user enters in the relevant/required information for the waitlist addition:
+* Guest name
+* Guest phone number
+* Wait time estimate (in minutes)
+* (Optional) Notes or special requests
+
+B) Include 'X' button in the upper-right corner if the user wishes to cancel adding someone to the waitlist 
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
-| Bella | Story 1 - task 1 | ? hours | ? hours |
+| Bella | Story 1 - task 1 | 2 hours | ? hours |
+| Bella | Story 1 - task 2 | 3 hours | ? hours |
+| Bella | Story 1 - task 3 | 3 hours | ? hours |

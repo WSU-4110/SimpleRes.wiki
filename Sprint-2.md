@@ -69,20 +69,20 @@ Create a pop-up when the user selects the existing "create new" button within th
 
 ##### * **Task 2**
 A) If the user selects 'reservation', then a pop-up window will appear where the user enters in the relevant/required information for the reservation:
-* Guest name
-* Guest phone number
-* Time of reservation (between 4pm-9pm)
-* Date of reservation (up to one month in advance)
-* (Optional) Notes or special requests
+* Guest name - user enters
+* Guest phone number - user enters
+* Time of reservation (between 4pm-9pm) - choose from spinner
+* Date of reservation (up to one month in advance) - choose from spinner (or user enters?)
+* (Optional) Notes or special requests - user enters
 
 B) Include 'X' button in upper-right corner if user wishes to cancel creating the reservation 
 
 ##### * **Task 3**
 A) If the user selects 'waitlist', then a pop-up window will appear where the user enters in the relevant/required information for the waitlist addition:
-* Guest name
-* Guest phone number
-* Wait time estimate (in minutes)
-* (Optional) Notes or special requests
+* Guest name - user enters
+* Guest phone number - user enters
+* Wait time estimate (in minutes) - choose from spinner 
+* (Optional) Notes or special requests - user enters
 
 B) Include 'X' button in the upper-right corner if the user wishes to cancel adding someone to the waitlist 
 

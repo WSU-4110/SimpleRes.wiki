@@ -88,6 +88,6 @@ B) Include 'X' button in the upper-right corner if the user wishes to cancel add
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
-| Bella | Story 1 - task 1 | 2 hours | ? hours |
+| Bella | Story 1 - task 1 | 2 hours | 2 hours |
 | Bella | Story 1 - task 2 | 3 hours | ? hours |
 | Bella | Story 1 - task 3 | 3 hours | ? hours |

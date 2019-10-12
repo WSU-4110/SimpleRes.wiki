@@ -73,6 +73,7 @@ A) If the user selects 'reservation', then a pop-up window will appear where the
 * Guest phone number - user enters
 * Time of reservation (between 4pm-9pm) - choose from spinner
 * Date of reservation (up to one month in advance) - choose from spinner (or user enters?)
+* Party size
 * (Optional) Notes or special requests - user enters
 
 B) Include 'X' button in upper-right corner if user wishes to cancel creating the reservation 
@@ -82,6 +83,7 @@ A) If the user selects 'waitlist', then a pop-up window will appear where the us
 * Guest name - user enters
 * Guest phone number - user enters
 * Wait time estimate (in minutes) - choose from spinner 
+* Party size
 * (Optional) Notes or special requests - user enters
 
 B) Include 'X' button in the upper-right corner if the user wishes to cancel adding someone to the waitlist 

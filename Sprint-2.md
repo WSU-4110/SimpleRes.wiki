@@ -65,7 +65,7 @@ Story #10 (Fernando): Ensure all reservation and waitlist data is stored in loca
 #### **Story #1: Create pop-up for creating reservation and waitlist parties **
 
 ##### * **Task 1**
-Create a pop-up when the user selects the existing "create new" button within the top-bar of the main interface, asking the user to select if they wish to make a reservation or add a party to the waitlist
+Create a pop-up when the user selects the existing "Add Party" button within the top-bar of the main interface, asking the user to select if they wish to make a reservation or add a party to the waitlist
 
 ##### * **Task 2**
 A) If the user selects 'reservation', then a pop-up window will appear where the user enters in the relevant/required information for the reservation:

@@ -36,6 +36,7 @@ Below is a list of assumptions that will be used for the restaurant this applica
 * Restaurant is only open for dinner service, 7 days a week Monday-Sunday
 * Business hours are: 4pm-10pm (reservations only allowed until 9pm)
 * Restaurant allows reservations up to one month in advance
+* Restaurant can accommodate parties of size 1-9
 
 ### **Stories to be completed:**
 

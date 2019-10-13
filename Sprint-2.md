@@ -27,9 +27,9 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 
 ### **Estimated man-hours to be spent on sprint 2:** 
 
-8 hours per person, per week * 2 weeks = 16hrs per person
+8 hours per person, per week * 3 weeks = 24hrs per person
 
-64 total hours
+96 total hours
 
 ### **Relevant information:**
 Below is a list of assumptions that will be used for the restaurant this application is designed for:
@@ -46,7 +46,7 @@ Story #1.5 (Michael): Create datePicker for reservation dates in pop-up
 
 Story #2 (Fernando): Take user input and create a reservation or waitlist object
 
-Story #3 (Hadi): Convert side bar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs [as shown in mock-up in the product backlog], shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")
+Story #3 (Hadi): Convert side bar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")
 
 Story #4 (Hadi): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time
 
@@ -74,11 +74,13 @@ A) If the user selects 'reservation', then a pop-up window will appear where the
 * Guest name - user enters
 * Guest phone number - user enters
 * Time of reservation (between 4pm-9pm) - choose from spinner
-* [Date of reservation (up to one month in advance) - choose from datePicker dialog]:: SPACE FOR ONLY
+* [Date of reservation (up to one month in advance) -> [choose from datePicker dialog]
 * Party size - user enters
 * (Optional) Notes or special requests - user enters
 
 B) Include 'X' button in upper-right corner if user wishes to cancel creating the reservation 
+
+C) Button to 'create reservation' -> [collected information will be stored] and the window will close 
 
 ##### * **Task 3**
 A) If the user selects 'waitlist', then a pop-up window will appear where the user enters in the relevant/required information for the waitlist addition:
@@ -88,7 +90,10 @@ A) If the user selects 'waitlist', then a pop-up window will appear where the us
 * Party size - user enters
 * (Optional) Notes or special requests - user enters
 
-B) Include 'X' button in the upper-right corner if the user wishes to cancel adding someone to the waitlist 
+B) Include 'X' button in the upper-right corner if the user wishes to cancel adding someone to the waitlist
+
+C) Button to 'add to waitlist' -> [collected information will be stored] and the window will close  
+
 
 #### **Story #1.5: Create datePicker for reservation dates in pop-up **
 

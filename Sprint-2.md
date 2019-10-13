@@ -35,12 +35,14 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 Below is a list of assumptions that will be used for the restaurant this application is designed for:
 * Restaurant is only open for dinner service, 7 days a week Monday-Sunday
 * Business hours are: 4pm-10pm (reservations only allowed until 9pm)
+* Restaurant offers reservations every 30 minutes from start of dinner service to end (4pm-9pm)
 * Restaurant allows reservations up to one month in advance
 * Restaurant can accommodate parties of size 1-9
 
 ### **Stories to be completed:**
-
 Story #1 (Bella): Create pop-up for creating reservation and waitlist parties
+
+Story #1.5 (Michael): Create datePicker for reservation dates in pop-up
 
 Story #2 (Fernando): Take user input and create a reservation or waitlist object
 
@@ -60,7 +62,6 @@ Story #9 (Bella): Implement edit button (within view option)
 
 Story #10 (Fernando): Ensure all reservation and waitlist data is stored in local storage, and is saved upon app closure and reopening  
 
-
 ### **Breakdown of each story:**
 
 #### **Story #1: Create pop-up for creating reservation and waitlist parties **
@@ -73,8 +74,8 @@ A) If the user selects 'reservation', then a pop-up window will appear where the
 * Guest name - user enters
 * Guest phone number - user enters
 * Time of reservation (between 4pm-9pm) - choose from spinner
-* Date of reservation (up to one month in advance) - choose from spinner (or user enters?)
-* Party size
+* [Date of reservation (up to one month in advance) - choose from datePicker dialog]:: SPACE FOR ONLY
+* Party size - user enters
 * (Optional) Notes or special requests - user enters
 
 B) Include 'X' button in upper-right corner if user wishes to cancel creating the reservation 
@@ -84,13 +85,17 @@ A) If the user selects 'waitlist', then a pop-up window will appear where the us
 * Guest name - user enters
 * Guest phone number - user enters
 * Wait time estimate (in minutes) - choose from spinner 
-* Party size
+* Party size - user enters
 * (Optional) Notes or special requests - user enters
 
 B) Include 'X' button in the upper-right corner if the user wishes to cancel adding someone to the waitlist 
 
+#### **Story #1.5: Create datePicker for reservation dates in pop-up **
+
+##### * **Task 1**
+
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
 | Bella | Story 1 - task 1 | 2 hours | 2 hours |
-| Bella | Story 1 - task 2 | 3 hours | ? hours |
-| Bella | Story 1 - task 3 | 3 hours | ? hours |
+| Bella | Story 1 - task 2 | 3 hours | 3 hours |
+| Bella | Story 1 - task 3 | 3 hours | 3 hours |

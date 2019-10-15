@@ -99,9 +99,11 @@ C) Button to 'add to waitlist' -> [collected information will be stored] and the
 #### **Story #1.5: Create datePicker for reservation dates in pop-up **
 
 ##### * **Task 1**
+Show a date picker popup to select a date and update the popup with the date selected. 
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
 | Bella | Story 1 - task 1 | 2 hours | 2 hours |
 | Bella | Story 1 - task 2 | 3 hours | 3 hours |
 | Bella | Story 1 - task 3 | 3 hours | 3 hours |
+| Michael | Story 1.5 - task 1 | 2 hours | 4 hours |

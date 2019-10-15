@@ -21,9 +21,14 @@ In-person meetings:
 | 9/25 | Hadi, Michael, Fernando, Bella | Discussed goals, stories for sprint, assigned stories |
 | 10/1 | Hadi, Michael, Fernando, Bella | Progress check-in |
 | 10/8 | Hadi, Michael, Fernando, Bella | Finalized demo |
-| 10/9 | Hadi, Michael, Fernando, Bella | Sprint retrospective - Everything 100% completed! |
+| 10/9 | Hadi, Michael, Fernando, Bella | Sprint retrospective meeting |
 
+### **Sprint Retrospective Meeting Notes:**
+#### *What we accomplished*
+We completed 100% of the tasks and features/stories that we set out to accomplish for this sprint. We felt that we did a great job spreading out the workload between team members, and we kept up great communication between each other.
 
+#### *What we could work on for the next sprint*
+For the next sprint, we could make an effort to be more focused on completing code review, and documenting formally on GitHub. For sprint 1, we did not use GitHub's code review feature at all, we did an informal code review/testing process, so for future sprints we will make sure to utilize that feature on GitHub.
 
 ### **Stories to be completed:**
 

@@ -63,6 +63,8 @@ Story #9 (Bella): Implement edit button (within view option)
 
 Story #10 (Fernando): Ensure all reservation and waitlist data is stored in local storage, and is saved upon app closure and reopening  
 
+Story #10.5(Michael): Use the saved data from local storage to display the current status of tables after a restart of the app
+
 ### **Breakdown of each story:**
 
 #### **Story #1: Create pop-up for creating reservation and waitlist parties **
@@ -101,9 +103,15 @@ C) Button to 'add to waitlist' -> [collected information will be stored] and the
 ##### * **Task 1**
 Show a date picker popup to select a date and update the popup with the date selected. 
 
+#### **Story #10.5: Create datePicker for reservation dates in pop-up **
+
+##### * **Task 1**
+Make the data saved in local storage work with the table buttons on the interface.
+
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
 | Bella | Story 1 - task 1 | 2 hours | 2 hours |
 | Bella | Story 1 - task 2 | 3 hours | 3 hours |
 | Bella | Story 1 - task 3 | 3 hours | 3 hours |
 | Michael | Story 1.5 - task 1 | 2 hours | 4 hours |
+| Michael | Story 10.5 - task 1 | 2 hours | 2 hours |

@@ -25,6 +25,7 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 | --- | --- | --- |
 | 10/9 | Hadi, Michael, Fernando, Bella | Discussed goals for sprint 2, stories for sprint 2, assigned stories to be completed |
 | 10/15 | Hadi, Michael, Fernando, Bella | Planned more for sprint 2 and discussed progress |
+| 10/23 | Hadi, Michael, Fernando, Bella | Went over more details for sprint 2, adjusted timeline, and discussed progress |
 
 ### **Estimated man-hours to be spent on sprint 2:** 
 

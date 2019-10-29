@@ -26,6 +26,7 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 | 10/9 | Hadi, Michael, Fernando, Bella | Discussed goals for sprint 2, stories for sprint 2, assigned stories to be completed |
 | 10/15 | Hadi, Michael, Fernando, Bella | Planned more for sprint 2 and discussed progress |
 | 10/23 | Hadi, Michael, Fernando, Bella | Went over more details for sprint 2, adjusted timeline, and discussed progress |
+| 10/29 | Hadi, Michael, Fernando, Bella | Had a sprint 2 meeting, went over goals again, discussed progress, set up timeline to establish when stories will be completed |
 
 ### **Estimated man-hours to be spent on sprint 2:** 
 
@@ -53,12 +54,14 @@ Story #3 (Hadi): Convert side bar to scrollable container, with the "Reservation
 Story #4 (Hadi): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time
 * Add the padding
 * Make names clickable
+* FINISH BY TUESDAY 10/29 (Delete this once done)
 
 Story #5 (Bella): Pop-up menu when parties are clicked -> seat, cancel, view options
+* FINISH BY THURSDAY 10/31 (Delete this once done)
 
 Story #6 (Michael): Seat option - assign party to a table from the list / removes from list and database
 
-Story #7 (Michael/Fernando): Cancel option - removes party from list and database
+Story #7 (Fernando): Cancel option - removes party from list and database
 
 Story #8 (Bella): View option - shows party info with edit button to change the information
 
@@ -67,6 +70,27 @@ Story #9 (Bella): Implement edit button (within view option)
 Story #10 (Fernando): Ensure all reservation and waitlist data is stored in local storage, and is saved upon app closure and reopening  
 
 Story #10.5 (Michael): Use the saved data from local storage to display the current status of tables after a restart of the app
+
+## **DEADLINE - SUNDAY 11/3**
+
+These are all features from Sprint 3, if we have extra time and want to get ahead:
+
+(OPTIONAL)Story #11: Texting feature
+
+(OPTIONAL)Story #12: Check-in reservations when they arrive
+
+(OPTIONAL)Story #13: Add covers to cover counts
+
+(OPTIONAL)Story #14: Cosmetic touch-ups
+
+(OPTIONAL)Story #15: Texting feature
+
+(OPTIONAL)Story #16: Calendar feature so things are stored by day and time
+	* Always opens app to current day, but previous days can be viewed
+	* Tap calendar icon to open up mini calendar, goes to date that has been selected
+	* Loads reservations saved to that date
+
+(WILL DELETE THIS AFTER SUNDAY)
 
 ### **Breakdown of each story:**
 

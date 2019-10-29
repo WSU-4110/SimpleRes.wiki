@@ -51,6 +51,8 @@ Story #2 (Fernando): Take user input and create a reservation or waitlist object
 Story #3 (Hadi): Convert side bar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")
 
 Story #4 (Hadi): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time
+* Add the padding
+* Make names clickable
 
 Story #5 (Bella): Pop-up menu when parties are clicked -> seat, cancel, view options
 
@@ -64,7 +66,7 @@ Story #9 (Bella): Implement edit button (within view option)
 
 Story #10 (Fernando): Ensure all reservation and waitlist data is stored in local storage, and is saved upon app closure and reopening  
 
-Story #10.5(Michael): Use the saved data from local storage to display the current status of tables after a restart of the app
+Story #10.5 (Michael): Use the saved data from local storage to display the current status of tables after a restart of the app
 
 ### **Breakdown of each story:**
 

@@ -54,10 +54,10 @@ Story #3 (Hadi): Convert side bar to scrollable container, with the "Reservation
 Story #4 (Hadi): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time
 * Add the padding
 * Make names clickable
-* FINISH BY TUESDAY 10/29 (Delete this once done)
+* FINISH BY THURSDAY 10/31 (Delete this once done)
 
 Story #5 (Bella): Pop-up menu when parties are clicked -> seat, cancel, view options
-* FINISH BY THURSDAY 10/31 (Delete this once done)
+* FINISH BY FRIDAY 11/1 (Delete this once done)
 
 Story #6 (Michael): Seat option - assign party to a table from the list / removes from list and database
 
@@ -71,7 +71,7 @@ Story #10 (Fernando): Ensure all reservation and waitlist data is stored in loca
 
 Story #10.5 (Michael): Use the saved data from local storage to display the current status of tables after a restart of the app
 
-## **DEADLINE - SUNDAY 11/3**
+## **DEADLINE - SUNDAY 11/3, CAN USE MONDAY 11/4 IF NEEDED**
 
 These are all features from Sprint 3, if we have extra time and want to get ahead:
 

@@ -30,9 +30,9 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 
 ### **Estimated man-hours to be spent on sprint 2:** 
 
-8 hours per person, per week * 3 weeks = 24hrs per person
+8 hours per person, per week * 2 weeks = 16hrs per person
 
-96 total hours
+64 total hours
 
 ### **Relevant information:**
 Below is a list of assumptions that will be used for the restaurant this application is designed for:
@@ -47,16 +47,13 @@ Story #1 (Bella): Create a pop-up for creating reservation and waitlist parties
 
 Story #1.5 (Michael): Create date picker for reservation dates in pop-up
 
-Story #2 (Fernando): Take user input and create a reservation or waitlist object
+Story #2 (Fernando): Take user input and create a reservation or waitlist object  -> get added to list in order according to time for reservations, waitlist according to quote time 
 
 Story #3 (Hadi): Convert sidebar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")
 
-Story #4 (Hadi): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time
-* Make names clickable
-* FINISH BY THURSDAY 10/31 (Delete this once done)
+Story #4 (Hadi): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text)
 
 Story #5 (Bella): Pop-up menu when parties are clicked -> seat, cancel, view options
-* FINISH BY FRIDAY 11/1 (Delete this once done)
 
 Story #6 (Michael): Seat option - assign party to a table from the list / removes from list and database
 
@@ -93,11 +90,9 @@ These are all features from Sprint 3, if we have extra time and want to get ahea
 
 ### **Breakdown of each story:**
 
-#### **Story #1: Create pop-up for creating reservation and waitlist parties **
-
+#### **Story #1: Create pop-up for creating reservation and waitlist parties**
 ##### * **Task 1**
 Create a pop-up when the user selects the existing "Add Party" button within the top-bar of the main interface, asking the user to select if they wish to make a reservation or add a party to the waitlist
-
 ##### * **Task 2**
 A) If the user selects 'reservation', then a pop-up window will appear where the user enters in the relevant/required information for the reservation:
 * Guest name - user enters
@@ -124,19 +119,23 @@ B) Include 'X' button in the upper-right corner if the user wishes to cancel add
 C) Button to 'add to waitlist' -> [collected information will be stored] and the window will close  
 
 
-#### **Story #1.5: Create datePicker for reservation dates in pop-up **
-
+#### **Story #1.5: Create datePicker for reservation dates in pop-up**
 ##### * **Task 1**
 Show a date picker popup to select a date and update the popup with the date selected. 
 
-#### **Story #3: Convert sidebar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!") **
+#### **Story #3: Convert sidebar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")**
 
-#### **Story #4: Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time **
+#### **Story #4: Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text)**
 
-#### **Story #10.5: Create datePicker for reservation dates in pop-up **
-
+#### **Story #10.5: Create datePicker for reservation dates in pop-up**
 ##### * **Task 1**
 Make the data saved in local storage work with the table buttons on the interface.
+
+#### **Story #5: Pop-up menu when parties are clicked -> seat, cancel, view options**
+##### * **Task 1**
+Created menu resource file to store the menu options in.
+##### * **Task 2**
+Created statement to display the menu when a party is clicked and have the menu appear in that location, handle user input and included space to insert the appropriate intent to begin the corresponding activity for the user's selection.
 
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
@@ -145,10 +144,12 @@ Make the data saved in local storage work with the table buttons on the interfac
 | Bella | Story 1 - task 2 | 3 hours | 3 hours |
 | Bella | Story 1 - task 3 | 3 hours | 3 hours |
 | Michael | Story 1.5 - task 1 | 2 hours | 4 hours |
-| Michael | Story 10.5 - task 1 | 2 hours | 2 hours |
-| Fernando | Story 10 | ? hours | 8 hours |
 | Fernando | Story 2 | ? hours | ? hours |
 | Hadi | Story 3 - task 1 | 2 hours | 2 hours |
 | Hadi | Story 3 - task 1 | 2 hours | 2 hours |
 | Hadi | Story 3 - task 1 | 2 hours | 2 hours |
+| Bella | Story 5 - task 1 | 1 hours | 1 hours |
+| Bella | Story 5 - task 2 | 3 hours | 3 hours |
+| Fernando | Story 10 | ? hours | 8 hours |
+| Michael | Story 10.5 - task 1 | 2 hours | 2 hours |
 

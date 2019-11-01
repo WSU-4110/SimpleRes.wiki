@@ -38,21 +38,20 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 Below is a list of assumptions that will be used for the restaurant this application is designed for:
 * Restaurant is only open for dinner service, 7 days a week Monday-Sunday
 * Business hours are: 4pm-10pm (reservations only allowed until 9pm)
-* Restaurant offers reservations every 30 minutes from start of dinner service to end (4pm-9pm)
+* Restaurant offers reservations every 30 minutes from the start of dinner service to end (4pm-9pm)
 * Restaurant allows reservations up to one month in advance
 * Restaurant can accommodate parties of size 1-9
 
 ### **Stories to be completed:**
-Story #1 (Bella): Create pop-up for creating reservation and waitlist parties
+Story #1 (Bella): Create a pop-up for creating reservation and waitlist parties
 
-Story #1.5 (Michael): Create datePicker for reservation dates in pop-up
+Story #1.5 (Michael): Create date picker for reservation dates in pop-up
 
 Story #2 (Fernando): Take user input and create a reservation or waitlist object
 
-Story #3 (Hadi): Convert side bar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")
+Story #3 (Hadi): Convert sidebar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")
 
 Story #4 (Hadi): Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time
-* Add the padding
 * Make names clickable
 * FINISH BY THURSDAY 10/31 (Delete this once done)
 
@@ -61,13 +60,13 @@ Story #5 (Bella): Pop-up menu when parties are clicked -> seat, cancel, view opt
 
 Story #6 (Michael): Seat option - assign party to a table from the list / removes from list and database
 
-Story #7 (Fernando): Cancel option - removes party from list and database
+Story #7 (Fernando): Cancel option - removes the party from list and database
 
 Story #8 (Bella): View option - shows party info with edit button to change the information
 
 Story #9 (Bella): Implement edit button (within view option)
 
-Story #10 (Fernando): Ensure all reservation and waitlist data is stored in local storage, and is saved upon app closure and reopening  
+Story #10 (Fernando): Ensure all reservation and waitlist data is stored in local storage and is saved upon app closure and reopening  
 
 Story #10.5 (Michael): Use the saved data from local storage to display the current status of tables after a restart of the app
 
@@ -86,8 +85,8 @@ These are all features from Sprint 3, if we have extra time and want to get ahea
 (OPTIONAL)Story #15: Texting feature
 
 (OPTIONAL)Story #16: Calendar feature so things are stored by day and time
-	* Always opens app to current day, but previous days can be viewed
-	* Tap calendar icon to open up mini calendar, goes to date that has been selected
+	* Always opens the app to current day, but previous days can be viewed
+	* Tap calendar icon to open up the mini calendar, goes to date that has been selected
 	* Loads reservations saved to that date
 
 (WILL DELETE THIS AFTER SUNDAY)
@@ -130,10 +129,15 @@ C) Button to 'add to waitlist' -> [collected information will be stored] and the
 ##### * **Task 1**
 Show a date picker popup to select a date and update the popup with the date selected. 
 
+#### **Story #3: Convert sidebar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!") **
+
+#### **Story #4: Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text) -> get added in order according to time for reservations, waitlist according to quote time **
+
 #### **Story #10.5: Create datePicker for reservation dates in pop-up **
 
 ##### * **Task 1**
 Make the data saved in local storage work with the table buttons on the interface.
+
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
@@ -144,3 +148,7 @@ Make the data saved in local storage work with the table buttons on the interfac
 | Michael | Story 10.5 - task 1 | 2 hours | 2 hours |
 | Fernando | Story 10 | ? hours | 8 hours |
 | Fernando | Story 2 | ? hours | ? hours |
+| Hadi | Story 3 - task 1 | 2 hours | 2 hours |
+| Hadi | Story 3 - task 1 | 2 hours | 2 hours |
+| Hadi | Story 3 - task 1 | 2 hours | 2 hours |
+

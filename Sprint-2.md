@@ -67,26 +67,12 @@ Story #10 (Fernando): Ensure all reservation and waitlist data is stored in loca
 
 Story #10.5 (Michael): Use the saved data from local storage to display the current status of tables after a restart of the app
 
-## **DEADLINE - SUNDAY 11/3, CAN USE MONDAY 11/4 IF NEEDED**
+Story #11 : Add a refresh button above the reservation and waitlist 
 
-These are all features from Sprint 3, if we have extra time and want to get ahead:
-
-(OPTIONAL)Story #11: Texting feature
-
-(OPTIONAL)Story #12: Check-in reservations when they arrive
-
-(OPTIONAL)Story #13: Add covers to cover counts
-
-(OPTIONAL)Story #14: Cosmetic touch-ups
-
-(OPTIONAL)Story #15: Texting feature
-
-(OPTIONAL)Story #16: Calendar feature so things are stored by day and time
-	* Always opens the app to current day, but previous days can be viewed
-	* Tap calendar icon to open up the mini calendar, goes to date that has been selected
-	* Loads reservations saved to that date
-
-(WILL DELETE THIS AFTER SUNDAY)
+## **Bug S Q U A S H**
+* Bug #1 - Empty message list
+* Bug #2 - Reservation and waitlist column switch
+* Bug #3 - Time cut off for waitlist entries
 
 ### **Breakdown of each story:**
 
@@ -117,7 +103,6 @@ A) If the user selects 'waitlist', then a pop-up window will appear where the us
 B) Include 'X' button in the upper-right corner if the user wishes to cancel adding someone to the waitlist
 
 C) Button to 'add to waitlist' -> [collected information will be stored] and the window will close  
-
 
 #### **Story #1.5: Create datePicker for reservation dates in pop-up**
 ##### * **Task 1**

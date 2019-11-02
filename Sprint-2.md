@@ -69,7 +69,7 @@ Story #10.5 (Michael): Use the saved data from local storage to display the curr
 
 Story #11 : Add a refresh button above the reservation and waitlist 
 
-## **Bug S Q U A S H**
+## **Bug  S Q U A S H**
 * Bug #1 - Empty message list
 * Bug #2 - Reservation and waitlist column switch
 * Bug #3 - Time cut off for waitlist entries

@@ -118,6 +118,10 @@ Created menu resource file to store the menu options in.
 ##### * **Task 2**
 Created statement to display the menu when a party is clicked and have the menu appear in that location, handle user input and included space to insert the appropriate intent to begin the corresponding activity for the user's selection.
 
+#### **Story #6: Seat option - assign party to a table from the list / removes from list and database**
+##### * **Task 1**
+Seating option updates the table buttons name with the party name from the wait list or reservation list removes the party from the list and updates the view.
+
 #### **Story #10.5: Create datePicker for reservation dates in pop-up**
 ##### * **Task 1**
 Make the data saved in local storage work with the table buttons on the interface.
@@ -139,6 +143,7 @@ Add button in top bar, refresh list data when it is pressed.
 | Hadi | Story 3 - task 1 | 2 hours | 2 hours |
 | Bella | Story 5 - task 1 | 1 hours | 1 hours |
 | Bella | Story 5 - task 2 | 3 hours | 3 hours |
+| Bella | Story 6 - task 1 | 3 hours | 3 hours |
 | Fernando | Story 10 | ? hours | 8 hours |
 | Michael | Story 10.5 - task 1 | 2 hours | 2 hours |
 | Bella | Story 11 - task 1 | 1 hours | 1 hours |

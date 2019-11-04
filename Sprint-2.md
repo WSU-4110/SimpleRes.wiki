@@ -42,6 +42,12 @@ Below is a list of assumptions that will be used for the restaurant this applica
 * Restaurant allows reservations up to one month in advance
 * Restaurant can accommodate parties of size 1-9
 
+### **STILL NEED**
+* Fix the "empty list message"
+* Add notes to database
+* Validate phone number input to make sure 10 digits entered (currently any amount 1-10 is allowed)
+* Get the times to work for viewing parties
+
 ### **Stories to be completed:**
 Story #1 (Bella): Create a pop-up for creating reservation and waitlist parties
 

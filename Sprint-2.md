@@ -27,6 +27,7 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 | 10/15 | Hadi, Michael, Fernando, Bella | Planned more for sprint 2 and discussed progress |
 | 10/23 | Hadi, Michael, Fernando, Bella | Went over more details for sprint 2, adjusted timeline, and discussed progress |
 | 10/29 | Hadi, Michael, Fernando, Bella | Had a sprint 2 meeting, went over goals again, discussed progress, set up timeline to establish when stories will be completed |
+| 11/5 | Hadi, Michael, Fernando, Bella | Met to discuss sprint 2, begin some planning for sprint 3|
 
 ### **Estimated man-hours to be spent on sprint 2:** 
 
@@ -42,7 +43,7 @@ Below is a list of assumptions that will be used for the restaurant this applica
 * Restaurant allows reservations up to one month in advance
 * Restaurant can accommodate parties of size 1-9
 
-### **STILL NEED - - - - - - - - - - - - - ! ! ! ! ! ! ! !**
+### **Adding to backlog for sprint 3**
 * Add notes to database
 * Validate phone number input to make sure 10 digits entered (currently any amount 1-10 is allowed)
 * Get the times to work for viewing parties
@@ -113,6 +114,8 @@ C) Button to 'add to waitlist' -> [collected information will be stored] and the
 ##### * **Task 1**
 Show a date picker popup to select a date and update the popup with the date selected. 
 
+#### **Story #2: Take user input and create a reservation or waitlist object  -> get added to list in order according to time for reservations, waitlist according to quote time** 
+
 #### **Story #3: Convert sidebar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")**
 ##### * **Task 1**
 Create a party class that gets the information, acts as an Object class.
@@ -124,6 +127,7 @@ Create the Items Layout for both Listviews(Reservation and Waitlist) with a chec
 Create the ListViews, Connect them with the other components and implement them in the main interface.
 ##### * **Task 5**
 Make the lists display Empty list messages.
+
 #### **Story #4: Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text)**
 ##### * **Task 1**
 Make the List Clickable and finalize the lists.
@@ -140,11 +144,27 @@ Seating option updates the table buttons name with the party name from the wait 
 ##### * **Task 2**
 Added ability to change the status of the tables to seated and made the tables change color when seated using the wait list and reservation list.
 
+#### **Story #7: Cancel option - removes the party from list and database**
+
+#### **Story #8: View option - shows party info with edit button to change the information**
+##### * **Task 1**
+When user selects the 'view' option for a reservation or party, a pop-up window almost identical to its respective original creation screen. 
+##### * **Task 2**
+When the pop-up activity begins, the database ID corresponding to the specific entry will be passed. Creating a link to the database and using the passed ID, the party's information will be populated to the form so that the user can view it 
+##### * **Task 3**
+Include a close window button in the corner of the pop-up that will close the pop-up and disregard any changes, if any were made, to the party.
+
+#### **Story #9: Implement edit button (within view option)**
+##### * **Task 1**
+When the user is viewing a party, the form will be populated with all information on the party, and the user will have the option to edit any of these fields
+##### * **Task 2**
+A 'Save and Exit' button in the lower right corner will save any changes that the user made to the party and record those changes in the database for that party.
+
 #### **Story #10.5: Create datePicker for reservation dates in pop-up**
 ##### * **Task 1**
 Make the data saved in local storage work with the table buttons on the interface.
 
-#### **Story #11: Add a refresh button above the reservation and waitlist **
+#### **Story #11: Add a refresh button above the reservation and waitlist**
 ##### * **Task 1**
 Add button in top bar, refresh list data when it is pressed.
 
@@ -166,6 +186,11 @@ Add button in top bar, refresh list data when it is pressed.
 | Bella | Story 5 - task 2 | 3 hours | 3 hours |
 | Michael | Story 6 - task 1 | 3 hours | 4 hours |
 | Michael | Story 6 - task 2 | 2 hours | 3 hours |
+| Bella | Story 8 - task 1 | 3 hours | 3 hours |
+| Bella | Story 8 - task 2 | 2 hours | 2 hours |
+| Bella | Story 8 - task 3 | 1 hours | 1 hours |
+| Bella | Story 9 - task 1 | 2 hours | 2 hours |
+| Bella | Story 9 - task 2 | 2 hours | 2 hours |
 | Fernando | Story 10 | ? hours | 8 hours |
 | Michael | Story 10.5 - task 1 | 2 hours | 2 hours |
 | Bella | Story 11 - task 1 | 1 hours | 1 hour |

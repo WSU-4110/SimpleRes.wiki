@@ -114,8 +114,19 @@ C) Button to 'add to waitlist' -> [collected information will be stored] and the
 Show a date picker popup to select a date and update the popup with the date selected. 
 
 #### **Story #3: Convert sidebar to scrollable container, with the "Reservation" and "Time...party name...etc" and respective waitlist tabs (as shown in mock-up in the product backlog), shows a message when there are none ("No reservations have been made!", "No parties on waitlist at this time!")**
-
+##### * **Task 1**
+Create a party class that gets the information, acts as an Object class.
+##### * **Task 2**
+Create List Adapters for both Listviews(Reservation and Waitlist)
+##### * **Task 3**
+Create the Items Layout for both Listviews(Reservation and Waitlist) with a checkbox, time, name, and size.
+##### * **Task 4**
+Create the ListViews, Connect them with the other components and implement them in the main interface.
+##### * **Task 5**
+Make the lists display Empty list messages.
 #### **Story #4: Add reservation or waitlist clickable-object to scrolling list (they are the same except for time / here vs. text)**
+##### * **Task 1**
+Make the List Clickable and finalize the lists.
 
 #### **Story #5: Pop-up menu when parties are clicked -> seat, cancel, view options**
 ##### * **Task 1**

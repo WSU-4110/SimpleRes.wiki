@@ -137,6 +137,8 @@ Created statement to display the menu when a party is clicked and have the menu 
 #### **Story #6: Seat option - assign party to a table from the list / removes from list and database**
 ##### * **Task 1**
 Seating option updates the table buttons name with the party name from the wait list or reservation list removes the party from the list and updates the view.
+##### * **Task 2**
+Added ability to change the status of the tables to seated and made the tables change color when seated using the wait list and reservation list.
 
 #### **Story #10.5: Create datePicker for reservation dates in pop-up**
 ##### * **Task 1**
@@ -163,6 +165,7 @@ Add button in top bar, refresh list data when it is pressed.
 | Bella | Story 5 - task 1 | 1 hours | 1 hour |
 | Bella | Story 5 - task 2 | 3 hours | 3 hours |
 | Michael | Story 6 - task 1 | 3 hours | 4 hours |
+| Michael | Story 6 - task 2 | 1 hours | 1 hours |
 | Fernando | Story 10 | ? hours | 8 hours |
 | Michael | Story 10.5 - task 1 | 2 hours | 2 hours |
 | Bella | Story 11 - task 1 | 1 hours | 1 hour |

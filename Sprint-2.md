@@ -154,7 +154,7 @@ Add button in top bar, refresh list data when it is pressed.
 | Bella | Story 1 - task 1 | 2 hours | 2 hours |
 | Bella | Story 1 - task 2 | 3 hours | 3 hours |
 | Bella | Story 1 - task 3 | 3 hours | 3 hours |
-| Michael | Story 1.5 - task 1 | 2 hours | 4 hours |
+| Michael | Story 1.5 - task 1 | 2 hours | 5 hours |
 | Fernando | Story 2 | ? hours | ? hours |
 | Hadi | Story 3 - task 1 | 1.5 hours | 1 hours |
 | Hadi | Story 3 - task 2 | 3 hours | 2 hours |
@@ -165,7 +165,7 @@ Add button in top bar, refresh list data when it is pressed.
 | Bella | Story 5 - task 1 | 1 hours | 1 hour |
 | Bella | Story 5 - task 2 | 3 hours | 3 hours |
 | Michael | Story 6 - task 1 | 3 hours | 4 hours |
-| Michael | Story 6 - task 2 | 1 hours | 1 hours |
+| Michael | Story 6 - task 2 | 2 hours | 3 hours |
 | Fernando | Story 10 | ? hours | 8 hours |
 | Michael | Story 10.5 - task 1 | 2 hours | 2 hours |
 | Bella | Story 11 - task 1 | 1 hours | 1 hour |

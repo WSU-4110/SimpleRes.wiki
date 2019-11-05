@@ -43,11 +43,6 @@ Below is a list of assumptions that will be used for the restaurant this applica
 * Restaurant allows reservations up to one month in advance
 * Restaurant can accommodate parties of size 1-9
 
-### **Adding to backlog for sprint 3**
-* Add notes to database
-* Validate phone number input to make sure 10 digits entered (currently any amount 1-10 is allowed)
-* Get the times to work for viewing parties
-
 ### **Stories to be completed:**
 Story #1 (Bella): Create a pop-up for creating reservation and waitlist parties
 
@@ -74,11 +69,6 @@ Story #10 (Fernando): Ensure all reservation and waitlist data is stored in loca
 Story #10.5 (Michael): Use the saved data from local storage to display the current status of tables after a restart of the app
 
 Story #11 (Bella): Add a refresh button above the reservation and waitlist 
-
-## **Bug  S Q U A S H**
-* Bug #1 - Empty message list
-* Bug #2 - Reservation and waitlist column switch
-* Bug #3 - Time cut off for waitlist entries
 
 ### **Breakdown of each story:**
 
@@ -168,6 +158,15 @@ Make the data saved in local storage work with the table buttons on the interfac
 ##### * **Task 1**
 Add button in top bar, refresh list data when it is pressed.
 
+### **Adding to backlog for sprint 3**
+* Add notes to database
+* Validate phone number input to make sure 10 digits entered (currently any amount 1-10 is allowed)
+* Get the times to work for viewing parties
+
+### **Bug  S Q U A S H**
+* Bug #1 - Empty message list
+* Bug #2 - Reservation and waitlist column switch
+* Bug #3 - Time cut off for waitlist entries
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |

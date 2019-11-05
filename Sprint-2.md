@@ -154,14 +154,17 @@ Add button in top bar, refresh list data when it is pressed.
 | Bella | Story 1 - task 3 | 3 hours | 3 hours |
 | Michael | Story 1.5 - task 1 | 2 hours | 4 hours |
 | Fernando | Story 2 | ? hours | ? hours |
-| Hadi | Story 3 - task 1 | 2 hours | 2 hours |
-| Hadi | Story 3 - task 1 | 2 hours | 2 hours |
-| Hadi | Story 3 - task 1 | 2 hours | 2 hours |
-| Bella | Story 5 - task 1 | 1 hours | 1 hours |
+| Hadi | Story 3 - task 1 | 1.5 hours | 1 hours |
+| Hadi | Story 3 - task 2 | 3 hours | 2 hours |
+| Hadi | Story 3 - task 3 | 3 hours | 1.5 hours |
+| Hadi | Story 3 - task 4 | 2 hours | 4 hours |
+| Hadi | Story 3 - task 5 | 1 hours | 2 hours |
+| Hadi | Story 4 - task 1 | 2 hours | 2 hours |
+| Bella | Story 5 - task 1 | 1 hours | 1 hour |
 | Bella | Story 5 - task 2 | 3 hours | 3 hours |
 | Michael | Story 6 - task 1 | 3 hours | 4 hours |
 | Fernando | Story 10 | ? hours | 8 hours |
 | Michael | Story 10.5 - task 1 | 2 hours | 2 hours |
-| Bella | Story 11 - task 1 | 1 hours | 1 hours |
+| Bella | Story 11 - task 1 | 1 hours | 1 hour |
 | Bella | Squashed bugs #2, #3 | 1.5 hours | 1.5 hours |
 

@@ -17,8 +17,14 @@ add pop-up when parties are clicked on list to either "seat", "cancel", "view", 
 <br/>
 ensure all reservation and waitlist data is stored in local storage, and is saved upon app closure and reopening. <br/>
 
-### **Meetings:**
+### **Sprint Retrospective Meeting Notes:**
+#### *What we accomplished*
+We completed 100% of the tasks and features/stories that we set out to accomplish for this sprint. We felt that we did a great job spreading out the workload between team members, and we kept up great communication between each other.<<Make some edits to this
 
+#### *What we could work on for the next sprint*
+For the next sprint, we could make an effort to be more 
+
+### **Meetings:**
 In-person meetings - Daily " SCRUM meetings" over chat were held to maintain progress / active communication
 
 | Date of Meeting | Attendees | Relevant notes |

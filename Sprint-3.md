@@ -17,7 +17,6 @@
 3. If the date selected is a FUTURE date
 <br/>- then display a popup for that date that displays the date selected, as well as a list view that is identical to the party list view on the main interface screen showing any reservations or waitlist parties that have been added for the selected date
 <br/>- user can select a party to the view/edit pop-up activity, it works the same by passing dbID, etc.
-<br/>- (?Maybe) pop-up gives user the option to create a new party for that date right there??
 * Make an option to seat a walk-in party without adding to the list
 * Add a button that can display a key/legend for what table colors mean
 * Cosmetic touch-ups / changing colors / polishing UI
@@ -37,7 +36,19 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 64 total hours
 
 ### **Stories to be completed:**
-Story #1 (person):  
+Story #1 (Fernando): Need to add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers
+
+Story #2 (Hadi): Texting feature for waitlist parties
+
+Story #3 (Fernando): Get the times to work for viewing parties
+
+Story #4 (Bella): Validate input for when info is changed on the view/edit pop-up window
+
+Story #5 (Michael): Clean up seating option by creating an 'escape' button
+
+Story #6 (Bella and Michael): Need a better way to refresh the list
+
+Story #7 (person): Implement the calendar feature -> TO BE BROKEN DOWN
 
 ### **Breakdown of each story:**
 #### **Story #1:**

@@ -36,7 +36,7 @@ In-person meetings - Daily " SCRUM meetings" over chat were held to maintain pro
 64 total hours
 
 ### **Stories to be completed:**
-Story #1 (Fernando): Need to add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers
+Story #1 (Fernando): Add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers
 
 Story #2 (Hadi): Texting feature for waitlist parties
 
@@ -46,23 +46,32 @@ Story #4 (Bella): Validate input for when info is changed on the view/edit pop-u
 
 Story #5 (Michael): Clean up seating option by creating an 'escape' button
 
-Story #6 (Bella and Michael): Need a better way to refresh the list
+Story #6 (Michael): Need a better way to refresh the list
 
 Story #7 (person): Implement the calendar feature -> TO BE BROKEN DOWN
 
 ### **Breakdown of each story:**
-#### **Story #1:**
+#### **Story #1: Add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers**
 ##### * **Task 1**
 change database interface to take additional values for the new column
 ##### * **Task 2**
 change the code in the activities to account for the notes
+
+#### **Story #4: Validate input for when info is changed on the view/edit pop-up window**
+##### * **Task 1**
+change functions in the create reservation and waitlist party pop-ups to validate the phone number input
+##### * **Task 2**
+add functions in the view reservation and waitlist party pop-ups to actually validate the input when a user opts to save changes that they have made
+
 ### **Bug  S Q U A S H**
 * Keep track of any bugs here
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
-| Fernando | Story 1 Task 1 | 8 | 4 |
-| Fernando | Story 1 Task 2 | 8 | 4 |
+| Fernando | Story 1 - Task 1 | 8 | 4 |
+| Fernando | Story 1 - Task 2 | 8 | 4 |
+| Bella | Story 4 - Task 1 | 2 | 2 |
+| Bella | Story 4 - Task 2 | 2 | 2 |
 | Hadi | Story | ? | ? |
 | Fernando | Story 3 | 1 | 1 |
 | Michael | Story | ? | ? |

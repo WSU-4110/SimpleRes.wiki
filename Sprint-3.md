@@ -59,7 +59,7 @@ Story #7 (person): Implement the calendar feature -> TO BE BROKEN DOWN
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
-| Fernando | Story 1 | 4 | 4 |
+| Fernando | Story 1 | 8 | 4 |
 | Hadi | Story | ? | ? |
 | Fernando | Story 3 | 1 | 1 |
 | Michael | Story | ? | ? |

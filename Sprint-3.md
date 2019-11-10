@@ -53,13 +53,16 @@ Story #7 (person): Implement the calendar feature -> TO BE BROKEN DOWN
 ### **Breakdown of each story:**
 #### **Story #1:**
 ##### * **Task 1**
-
+change database interface to take additional values for the new column
+##### * **Task 2**
+change the code in the activities to account for the notes
 ### **Bug  S Q U A S H**
 * Keep track of any bugs here
 
 | Team member | Task to be completed | Estimated hours | Actual hours |
 | --- | --- | --- | --- |
-| Fernando | Story 1 | 8 | 4 |
+| Fernando | Story 1 Task 1 | 8 | 4 |
+| Fernando | Story 1 Task 2 | 8 | 4 |
 | Hadi | Story | ? | ? |
 | Fernando | Story 3 | 1 | 1 |
 | Michael | Story | ? | ? |

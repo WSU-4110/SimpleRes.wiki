@@ -48,7 +48,33 @@ Story #5 (Michael): Clean up seating option by creating an 'escape' button
 
 Story #6 (Michael): Need a better way to refresh the list
 
-Story #7 (person): Implement the calendar feature -> TO BE BROKEN DOWN
+-- BEGIN calendar feature stories
+Story #7 (person): Create DatePicker pop-up when the user selects the calendar button in the top bar
+
+Story #8 (person): Create empty pop-up templates for when when user selects PAST or FUTURE date
+
+Story #9 (person): Fill PAST pop-up template
+* PAST:
+<br/>- At top: display selected date (database not needed, date selected will be passed to this activity)
+<br/>- If cover count information, display it 
+<br/>- Otherwise, display message saying "No information available for this date"
+
+Story #10 (person): Fill FUTURE pop-up template
+* FUTURE:
+<br/>- At top: Display date selected (database not needed, date selected will be passed to this activity)
+<br/>- Show scrollable ListView similar to MainInterface one, except only for reservations
+<br/>- When list item is clicked, user can choose to VIEW/EDIT or CANCEL the party (similar to MI)
+
+Story #10 (person): Check to see which date is selected, and call proper pop-up
+* Populate the pop-up displayDate field with selected date by passing it to the activity
+
+Story #11 (person): Use pull information for selected date from database to populate list 
+* FUTURE:
+<br/>- Pull reservations and populate the list (display empty list if none have been made
+* PAST:
+<br/>- Pull cover count information (display none available message if none)
+
+-- END calendar feature stories
 
 ### **Breakdown of each story:**
 #### **Story #1: Add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers**
@@ -62,6 +88,10 @@ change the code in the activities to account for the notes
 change functions in the create reservation and waitlist party pop-ups to validate the phone number input
 ##### * **Task 2**
 add functions in the view reservation and waitlist party pop-ups to actually validate the input when a user opts to save changes that they have made
+##### * **Task 3**
+add toasts that prompt the user to enter any missing information for both reservation & waitlist create & view activities
+##### * **Task 4**
+remove refresh list button, as it is not needed any longer
 
 ### **Bug  S Q U A S H**
 * Keep track of any bugs here
@@ -72,6 +102,8 @@ add functions in the view reservation and waitlist party pop-ups to actually val
 | Fernando | Story 1 - Task 2 | 8 | 4 |
 | Bella | Story 4 - Task 1 | 2 | 2 |
 | Bella | Story 4 - Task 2 | 2 | 2 |
+| Bella | Story 4 - Task 3 | 2 | 2 |
+| Bella | Story 4 - Task 4 | .5 | .5 |
 | Hadi | Story | ? | ? |
 | Fernando | Story 3 | 1 | 1 |
 | Michael | Story | ? | ? |

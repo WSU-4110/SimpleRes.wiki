@@ -48,7 +48,7 @@ Story #5 (Michael): Clean up seating option by creating an 'escape' button
 
 Story #6 (Michael): Need a better way to refresh the list
 
--- BEGIN calendar feature stories
+-- BEGIN calendar feature stories <br/>
 Story #7 (person): Create DatePicker pop-up when the user selects the calendar button in the top bar
 
 Story #8 (person): Create empty pop-up templates for when when user selects PAST or FUTURE date

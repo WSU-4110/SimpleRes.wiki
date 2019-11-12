@@ -51,30 +51,34 @@ Story #5 (Michael): Clean up seating option by creating an 'escape' button
 Story #6 (Michael): Need a better way to refresh the list
 
 -- BEGIN calendar feature stories <br/>
-Story #7 (person): Create DatePicker pop-up when the user selects the calendar button in the top bar
+Story #7 (Michael): Create DatePicker pop-up when the user selects the calendar button in the top bar
+* Save the date selected as a string (Fernando, what is the best format to store it in for the DB???)
 
-Story #8 (person): Create empty pop-up templates for when when user selects PAST or FUTURE date
+Story #8 (Bella): Create empty pop-up templates for when when user selects PAST or FUTURE date
+* Will include dummy fields to be filled in by stories 10, 11, 12
 
-Story #9 (person): Fill PAST pop-up template
+Story #9 (Michael): Check to see which date is selected (Past or Future), and call proper pop-up
+* Populate the pop-up displayDate field with selected date by passing it to the activity
+
+Story #10 (Michael): Fill PAST pop-up template
 * PAST:
 <br/>- At top: display selected date (database not needed, date selected will be passed to this activity)
 <br/>- If cover count information, display it 
 <br/>- Otherwise, display message saying "No information available for this date"
 
-Story #10 (person): Fill FUTURE pop-up template
+Story #11 (Hadi): Fill FUTURE pop-up template
 * FUTURE:
 <br/>- At top: Display date selected (database not needed, date selected will be passed to this activity)
-<br/>- Show scrollable ListView similar to MainInterface one, except only for reservations
-<br/>- When list item is clicked, user can choose to VIEW/EDIT or CANCEL the party (similar to MI)
+<br/>- Show scrollable ListView (similar to MainInterface one), except only for reservations
+<br/>- When list item is clicked, user can choose to VIEW/EDIT or CANCEL the party (similar to Main Interface)
 
-Story #10 (person): Check to see which date is selected, and call proper pop-up
-* Populate the pop-up displayDate field with selected date by passing it to the activity
-
-Story #11 (person): Use pull information for selected date from database to populate list 
+Story #12 (Fernando): Use pull information for selected date from database to populate list 
 * FUTURE:
 <br/>- Pull reservations and populate the list (display empty list if none have been made
 * PAST:
 <br/>- Pull cover count information (display none available message if none)
+* Make sure that database is storing the cover count (by number of people in each party, not by number of tables)
+* Make sure that database can store the "check-mark status" for each party (will be used to checking the party in for reservations and for texting the waitlist parties).
 
 -- END calendar feature stories
 

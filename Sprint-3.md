@@ -17,6 +17,8 @@
 3. If the date selected is a FUTURE date
 <br/>- then display a popup for that date that displays the date selected, as well as a list view that is identical to the party list view on the main interface screen showing any reservations or waitlist parties that have been added for the selected date
 <br/>- user can select a party to the view/edit pop-up activity, it works the same by passing dbID, etc.
+* Keep track of completed covers for current shift and display accurate count as tables are seated
+* After a shift is over (10pm) store the cover count in the DB for that day
 * Make an option to seat a walk-in party without adding to the list
 * Add a button that can display a key/legend for what table colors mean
 * Cosmetic touch-ups / changing colors / polishing UI

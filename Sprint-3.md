@@ -82,6 +82,10 @@ Story #12 (Fernando): Use pull information for selected date from database to po
 
 -- END calendar feature stories
 
+Story #13 (Bella): Create pop-up for seating a walk-in party
+
+Story #14 (Michael): Complete seating feature for a walk-in party
+
 ### **Breakdown of each story:**
 #### **Story #1: Add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers**
 ##### * **Task 1**
@@ -99,6 +103,16 @@ add toasts that prompt the user to enter any missing information for both reserv
 ##### * **Task 4**
 remove refresh list button, as it is not needed any longer
 
+#### **Story #8: Create empty pop-up templates for when when user selects PAST or FUTURE date**
+##### * **Task 1**
+Create two new blank activities, one for viewing past dates and one for viewing future dates. Style each pop-up with empty fields to display the necessary information. The future pop-up will display the date selected and contain a scrollable list for the user to view reservations that have been made for that date, if any. the past pop-up will display the date selected and the amount of covers that were completed for that date, if any.
+##### * **Task 2*
+Add code/comments on each pop-up to indicate where/what information will need to be pulled from the database to be displayed on each pop-up. Add code/comments to the Main Interface activity that will call each activity depending on which date the user selects from the calendar.
+
+#### **Story #13: Create pop-up for seating a walk-in party**
+##### * **Task 1**
+Create a new menu option when the user taps the 'create new' button that gives the option to create a new walk-in party. Create and style a new pop-up window that is called when the user selects the 'walk-in' option that will prompt the user to enter the number of people in the party, or cancel the activity.
+
 ### **Bug  S Q U A S H**
 * Keep track of any bugs here
 
@@ -110,6 +124,9 @@ remove refresh list button, as it is not needed any longer
 | Bella | Story 4 - Task 2 | 2 | 2 |
 | Bella | Story 4 - Task 3 | 2 | 2 |
 | Bella | Story 4 - Task 4 | .5 | .5 |
+| Bella | Story 8 - Task 1 | 3 | 3 |
+| Bella | Story 8 - Task 2 | 1 | 1 |
+| Bella | Story 13 - Task 1 | 2 | 2 |
 | Hadi | Story | ? | ? |
 | Fernando | Story 3 | 1 | 1 |
 | Michael | Story | ? | ? |

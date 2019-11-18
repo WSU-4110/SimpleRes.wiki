@@ -106,7 +106,7 @@ remove refresh list button, as it is not needed any longer
 #### **Story #8: Create empty pop-up templates for when when user selects PAST or FUTURE date**
 ##### * **Task 1**
 Create two new blank activities, one for viewing past dates and one for viewing future dates. Style each pop-up with empty fields to display the necessary information. The future pop-up will display the date selected and contain a scrollable list for the user to view reservations that have been made for that date, if any. the past pop-up will display the date selected and the amount of covers that were completed for that date, if any.
-##### * **Task 2*
+##### * **Task 2**
 Add code/comments on each pop-up to indicate where/what information will need to be pulled from the database to be displayed on each pop-up. Add code/comments to the Main Interface activity that will call each activity depending on which date the user selects from the calendar.
 
 #### **Story #13: Create pop-up for seating a walk-in party**

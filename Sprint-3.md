@@ -20,6 +20,7 @@
 * Keep track of completed covers for current shift and display accurate count as tables are seated
 * After a shift is over (10pm) store the cover count in the DB for that day
 * Make an option to seat a walk-in party without adding to the list
+* Make checkboxes not clickable, but changeable by using the menu option 
 * Add a button that can display a key/legend for what table colors mean
 * Cosmetic touch-ups / changing colors / polishing UI
 * Code touch-ups / refactoring codebase / organizing files better
@@ -56,19 +57,17 @@ Story #7 (Michael): Create DatePicker pop-up when the user selects the calendar 
 
 Story #8 (Bella): Create empty pop-up templates for when when user selects PAST or FUTURE date
 * Will include dummy fields to be filled in by stories 10, 11, 12
+* Populate the pop-up displayDate fields with selected date that was passed to the activity
 
 Story #9 (Michael): Check to see which date is selected (Past or Future), and call proper pop-up
-* Populate the pop-up displayDate field with selected date by passing it to the activity
 
 Story #10 (Michael): Fill PAST pop-up template
 * PAST:
-<br/>- At top: display selected date (database not needed, date selected will be passed to this activity)
 <br/>- If cover count information, display it 
 <br/>- Otherwise, display message saying "No information available for this date"
 
 Story #11 (Hadi): Fill FUTURE pop-up template
 * FUTURE:
-<br/>- At top: Display date selected (database not needed, date selected will be passed to this activity)
 <br/>- Show scrollable ListView (similar to MainInterface one), except only for reservations
 <br/>- When list item is clicked, user can choose to VIEW/EDIT or CANCEL the party (similar to Main Interface)
 
@@ -85,6 +84,8 @@ Story #12 (Fernando): Use pull information for selected date from database to po
 Story #13 (Bella): Create pop-up for seating a walk-in party
 
 Story #14 (Michael): Complete seating feature for a walk-in party
+
+Story #15 (Bella): Change menu options for reservation and waitlist parties
 
 ### **Breakdown of each story:**
 #### **Story #1: Add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers**
@@ -108,10 +109,16 @@ remove refresh list button, as it is not needed any longer
 Create two new blank activities, one for viewing past dates and one for viewing future dates. Style each pop-up with empty fields to display the necessary information. The future pop-up will display the date selected and contain a scrollable list for the user to view reservations that have been made for that date, if any. the past pop-up will display the date selected and the amount of covers that were completed for that date, if any.
 ##### * **Task 2**
 Add code/comments on each pop-up to indicate where/what information will need to be pulled from the database to be displayed on each pop-up. Add code/comments to the Main Interface activity that will call each activity depending on which date the user selects from the calendar.
+##### * **Task 3**
+Write methods to parse through the dateSelected that is passed to the activity and return the date as string values to display in the pop-up.
 
 #### **Story #13: Create pop-up for seating a walk-in party**
 ##### * **Task 1**
 Create a new menu option when the user taps the 'create new' button that gives the option to create a new walk-in party. Create and style a new pop-up window that is called when the user selects the 'walk-in' option that will prompt the user to enter the number of people in the party, or cancel the activity.
+
+#### Story #15: Change menu options for reservation and waitlist parties**
+##### * **Task 1**
+Create two new menu resource files, adding 'Here' option for reservations and 'Text' option for waitlist parties. In the main interface change the menu called for reservations to the new reservation one and do the same thing for the waitlist parties. Add to reservation switch statement an option for 'Here' and add to the waitlist switch statement an option for 'Text'
 
 ### **Bug  S Q U A S H**
 * Keep track of any bugs here
@@ -120,14 +127,15 @@ Create a new menu option when the user taps the 'create new' button that gives t
 | --- | --- | --- | --- |
 | Fernando | Story 1 - Task 1 | 8 | 4 |
 | Fernando | Story 1 - Task 2 | 8 | 4 |
+| Fernando | Story 3 | 1 | 1 |
 | Bella | Story 4 - Task 1 | 2 | 2 |
 | Bella | Story 4 - Task 2 | 2 | 2 |
 | Bella | Story 4 - Task 3 | 2 | 2 |
 | Bella | Story 4 - Task 4 | .5 | .5 |
 | Bella | Story 8 - Task 1 | 3 | 3 |
-| Bella | Story 8 - Task 2 | 1 | 1 |
+| Bella | Story 8 - Task 2 | 2 | 2 |
 | Bella | Story 13 - Task 1 | 2 | 2 |
+| Bella | Story 15 - Task 1 | 1 | 1 |
 | Hadi | Story | ? | ? |
-| Fernando | Story 3 | 1 | 1 |
 | Michael | Story | ? | ? |
 | Bella | Story | ? | ? |

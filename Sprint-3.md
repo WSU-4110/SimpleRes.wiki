@@ -21,7 +21,7 @@
 * After a shift is over (10pm) store the cover count in the DB for that day
 * Make an option to seat a walk-in party without adding to the list
 * Make checkboxes not clickable, but changeable by using the menu option 
-* Add a button that can display a key/legend for what table colors mean
+* Need to add necessary documentation to GitHub page: readme.md and installation.md
 * Cosmetic touch-ups / changing colors / polishing UI
 * Code touch-ups / refactoring codebase / organizing files better
 

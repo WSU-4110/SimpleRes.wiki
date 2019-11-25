@@ -137,6 +137,12 @@ after the date picker at the top dismisses the appropriate popup will show up ba
 ##### * **Task 1**
 Create a new menu option when the user taps the 'create new' button that gives the option to create a new walk-in party. Create and style a new pop-up window that is called when the user selects the 'walk-in' option that will prompt the user to enter the number of people in the party, or cancel the activity.
 
+#### Story #14: Complete seating feature for a walk-in party**
+##### * **Task 1**
+after the popup is called a listener is created to look for which table is selected and will change the status to seated. 
+##### * **Task 2**
+Add the selected amount of people to the cover 
+
 #### Story #15: Change menu options for reservation and waitlist parties**
 ##### * **Task 1**
 Create two new menu resource files, adding 'Here' option for reservations and 'Text' option for waitlist parties. In the main interface change the menu called for reservations to the new reservation one and do the same thing for the waitlist parties. Add to reservation switch statement an option for 'Here' and add to the waitlist switch statement an option for 'Text'
@@ -162,7 +168,8 @@ Create two new menu resource files, adding 'Here' option for reservations and 'T
 | Michael | Story 6 - Task 1| 3 | 3 | 
 | Michael | Story 6 - Task 2| 1 | 1 |
 | Michael | Story 7 - Task 1| 2 | 2 |
-| Michael | Story 9| 3 | 3 |
-| Michael | Story 10| 1 |1 |
-| Michael | Story 14| 3 | 3 |
+| Michael | Story 9 - Task 1| 3 | 3 |
+| Michael | Story 9 - Task 2| 2 | 2 |
+| Michael | Story 10 - Task 1| 1 |1 |
+| Michael | Story 14 - Task 1| 3 | 3 |
 | Bella | Story | ? | ? |

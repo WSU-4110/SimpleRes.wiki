@@ -127,6 +127,12 @@ Add code/comments on each pop-up to indicate where/what information will need to
 ##### * **Task 3**
 Write methods to parse through the dateSelected that is passed to the activity and return the date as string values to display in the pop-up.
 
+#### **Story #9: Check to see which date is selected (Past or Future), and call proper pop-up**
+##### * **Task 1**
+implement an onDismiss listener in the main activity and add to the datepicker dialog code to send the information back to the main activity. Also added a way to differentiate between when you want to use the method in the ondismiss, since the other datepicker does not need to do this activity.
+##### * **Task 2**
+after the date picker at the top dismisses the appropriate popup will show up based on the date selected using the onDismiss listener, if it is the same as the current day it will inform the user with a toast saying "Current Day".
+
 #### **Story #13: Create pop-up for seating a walk-in party**
 ##### * **Task 1**
 Create a new menu option when the user taps the 'create new' button that gives the option to create a new walk-in party. Create and style a new pop-up window that is called when the user selects the 'walk-in' option that will prompt the user to enter the number of people in the party, or cancel the activity.

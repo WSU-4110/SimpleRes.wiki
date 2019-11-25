@@ -171,5 +171,5 @@ Create two new menu resource files, adding 'Here' option for reservations and 'T
 | Michael | Story 9 - Task 1| 3 | 3 |
 | Michael | Story 9 - Task 2| 2 | 2 |
 | Michael | Story 10 - Task 1| 1 |1 |
-| Michael | Story 14 - Task 1| 3 | 3 |
+| Michael | Story 14 - Task 1| 2 | 2 |
 | Bella | Story | ? | ? |

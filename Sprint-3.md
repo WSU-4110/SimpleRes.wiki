@@ -109,6 +109,12 @@ remove refresh list button, as it is not needed any longer
 create a button to cancel the seating option, by default it is invisible and you cant interact with it, once the seating option is selected from the lists or as a walkin party the button becomes visible. If the button is selected the app will stop listening for clicks on the tables and the seating task is cancelled. 
 
 
+#### **Story #6: Need a better way to refresh the list**
+##### * **Task 1**
+Change the code to start the activities to listen for their completion, once they complete code to refresh the lists on the interface is called.
+##### * **Task 2**
+Add code in each activity that it is listening to respond with the correct code to inform the main activity what to do.
+
 #### **Story #8: Create empty pop-up templates for when when user selects PAST or FUTURE date**
 ##### * **Task 1**
 Create two new blank activities, one for viewing past dates and one for viewing future dates. Style each pop-up with empty fields to display the necessary information. The future pop-up will display the date selected and contain a scrollable list for the user to view reservations that have been made for that date, if any. the past pop-up will display the date selected and the amount of covers that were completed for that date, if any.
@@ -142,8 +148,9 @@ Create two new menu resource files, adding 'Here' option for reservations and 'T
 | Bella | Story 13 - Task 1 | 2 | 2 |
 | Bella | Story 15 - Task 1 | 1 | 1 |
 | Hadi | Story | ? | ? |
-| Michael | Story 5 - Task 1| 2 | 2 |Clean up seating option by creating an 'escape' button
-| Michael | Story 6| 3 | 3 | Need a better way to refresh the list
+| Michael | Story 5 - Task 1| 2 | 2 |
+| Michael | Story 6 - Task 1| 3 | 3 | 
+| Michael | Story 6 - Task 2| 1 | 1 |
 | Michael | Story 7| 2 | 2 |
 | Michael | Story 9| 3 | 3 |
 | Michael | Story 10| 1 |1 |

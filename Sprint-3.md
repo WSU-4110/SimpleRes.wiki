@@ -111,9 +111,9 @@ create a button to cancel the seating option, by default it is invisible and you
 
 #### **Story #6: Need a better way to refresh the list**
 ##### * **Task 1**
-Change the code to start the activities to listen for their completion, once they complete code to refresh the lists on the interface is called.
+Change the code to start the activities to listen for their completion, once they complete, the code to refresh lists on the main interface is called.
 ##### * **Task 2**
-Add code in each activity that it is listening to respond with the correct code to inform the main activity what to do.
+Add code in each activity that the listener is attached to that will respond with the correct code to inform the main activity what to do.
 
 #### **Story #7: Create DatePicker pop-up when the user selects the calendar button in the top bar**
 ##### * **Task 1**

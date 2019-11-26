@@ -94,13 +94,13 @@ Story #16 : Display completed covers in lower right corner
 - Starts at 0 for day, updates with each reservation/wait-list/walk-in party that is sat at a table
 - Cover count is stored in database for that day
 
-Story #17 : Checkboxes are not clickable and only change when user hits 'here' or 'text' on the dropdown menu
+Story #17 (Bella): Checkboxes are not clickable and only change when user hits 'here' or 'text' on the dropdown menu
 
 Story #18 (Hadi): Add documentation to GitHub page (readme.md & installation.md)
 
-Story #19 : Make a toast when text button is here that says 'Texted {party name}' 
+Story #19 (Michael): Make a toast when text button is here that says 'Texted {party name}' 
 
-Story #20 : Set date-picker in View for future reservations to show the date selected (Should work)
+Story #20 : Set date-picker in View for future reservations to show the date selected (Should work, make sure it does)
  
 ### **Breakdown of each story:**
 #### **Story #1: Add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers**

@@ -96,7 +96,7 @@ Story #16 : Display completed covers in lower right corner
 
 Story #17 : Checkboxes are not clickable and only change when user hits 'here' or 'text' on the dropdown menu
 
-Story #18 : Add documentation to GitHub page (readme.dm & installation.md)
+Story #18 (Hadi): Add documentation to GitHub page (readme.md & installation.md)
 
 Story #19 : Make a toast when text button is here that says 'Texted {party name}' 
 

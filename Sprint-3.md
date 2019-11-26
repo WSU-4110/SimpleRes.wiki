@@ -18,7 +18,6 @@
 <br/>- then display a popup for that date that displays the date selected, as well as a list view that is identical to the party list view on the main interface screen showing any reservations or waitlist parties that have been added for the selected date
 <br/>- user can select a party to the view/edit pop-up activity, it works the same by passing dbID, etc.
 * Keep track of completed covers for current shift and display accurate count as tables are seated
-* After a shift is over (10pm) store the cover count in the DB for that day
 * Make an option to seat a walk-in party without adding to the list
 * Make checkboxes not clickable, but changeable by using the menu option 
 * Need to add necessary documentation to GitHub page: readme.md and installation.md
@@ -87,6 +86,22 @@ Story #14 (Michael): Complete seating feature for a walk-in party
 
 Story #15 (Bella): Change menu options for reservation and waitlist parties
 
+-- Last week
+
+(Fernando finishes populating past/future pop-ups)
+
+Story #16 : Display completed covers in lower right corner 
+- Starts at 0 for day, updates with each reservation/wait-list/walk-in party that is sat at a table
+- Cover count is stored in database for that day
+
+Story #17 : Checkboxes are not clickable and only change when user hits 'here' or 'text' on the dropdown menu
+
+Story #18 : Add documentation to GitHub page (readme.dm & installation.md)
+
+Story #19 : Make a toast when text button is here that says 'Texted {party name}' 
+
+Story #20 : Set date-picker in View for future reservations to show the date selected (Should work)
+ 
 ### **Breakdown of each story:**
 #### **Story #1: Add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers**
 ##### * **Task 1**
@@ -107,7 +122,6 @@ remove refresh list button, as it is not needed any longer
 #### **Story #5: Clean up seating option by creating an 'escape' button**
 ##### * **Task 1**
 create a button to cancel the seating option, by default it is invisible and you cant interact with it, once the seating option is selected from the lists or as a walkin party the button becomes visible. If the button is selected the app will stop listening for clicks on the tables and the seating task is cancelled. 
-
 
 #### **Story #6: Need a better way to refresh the list**
 ##### * **Task 1**

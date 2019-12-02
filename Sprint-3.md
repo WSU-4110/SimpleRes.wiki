@@ -102,10 +102,8 @@ Story #17 (Bella): Checkboxes are not clickable and only change when user hits '
 Story #18 (Hadi): Add documentation to GitHub page (readme.md & installation.md)
 
 Story #19 (Michael): Make a toast when text button is here that says 'Texted {party name}' 
-
-Story #20 : Set date-picker in View for future reservations to show the date selected (Should work, make sure it does)
  
-### **Breakdown of each story:**
+### **Breakdown of stories (if necessary):**
 #### **Story #1: Add waitlist notes to the database so they can be stored and then viewed and edited later, and keep track of completed covers**
 ##### * **Task 1**
 change database interface to take additional values for the new column
@@ -171,22 +169,28 @@ Create two new menu resource files, adding 'Here' option for reservations and 'T
 | --- | --- | --- | --- |
 | Fernando | Story 1 - Task 1 | 8 | 4 |
 | Fernando | Story 1 - Task 2 | 8 | 4 |
+| Hadi | Story 2 | 8 | 8 |
 | Fernando | Story 3 | 1 | 1 |
 | Bella | Story 4 - Task 1 | 2 | 2 |
 | Bella | Story 4 - Task 2 | 2 | 2 |
 | Bella | Story 4 - Task 3 | 2 | 2 |
 | Bella | Story 4 - Task 4 | .5 | .5 |
-| Bella | Story 8 - Task 1 | 3 | 3 |
-| Bella | Story 8 - Task 2 | 2 | 2 |
-| Bella | Story 13 - Task 1 | 2 | 2 |
-| Bella | Story 15 - Task 1 | 1 | 1 |
-| Hadi | Story | ? | ? |
 | Michael | Story 5 - Task 1| 2 | 2 |
 | Michael | Story 6 - Task 1| 3 | 3 | 
 | Michael | Story 6 - Task 2| 1 | 1 |
 | Michael | Story 7 - Task 1| 2 | 2 |
+| Bella | Story 8 - Task 1 | 3 | 3 |
+| Bella | Story 8 - Task 2 | 2 | 2 |
 | Michael | Story 9 - Task 1| 3 | 3 |
 | Michael | Story 9 - Task 2| 2 | 2 |
 | Michael | Story 10 - Task 1| 1 |1 |
+| Hadi | Story 11 | 5 | 5 |
+| Fernando | Story 12 | 8 | 8 |
+| Bella | Story 13 - Task 1 | 2 | 2 |
 | Michael | Story 14 - Task 1| 2 | 2 |
-| Bella | Story | ? | ? |
+| Bella | Story 15 - Task 1 | 1 | 1 |
+| Fernando | Story 16 | 5 | 5 |
+| Bella | Story 17 | 2 | 2 |
+| Hadi | Story 20 | 2 | 2 |
+| Michael | Story 19 | 1 | 1 |
+| Bella | Refactoring | 4 | 4 |

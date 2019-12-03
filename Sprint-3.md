@@ -99,7 +99,7 @@ Story #16 : Display completed covers in lower right corner
 
 Story #17 (Bella): Checkboxes are not clickable and only change when user hits 'here' or 'text' on the dropdown menu
 
-Story #18 (Hadi): Add documentation to GitHub page (readme.md & installation.md)
+Story #18 (Hadi): Add documentation to GitHub page (readme.md)
 
 Story #19 (Michael): Make a toast when text button is here that says 'Texted {party name}' 
  
@@ -109,7 +109,11 @@ Story #19 (Michael): Make a toast when text button is here that says 'Texted {pa
 change database interface to take additional values for the new column
 ##### * **Task 2**
 change the code in the activities to account for the notes
-
+#### **Story #2: Texting feature for waitlist parties**
+##### * **Task 1**
+Set an onClicklistener when choose text.
+##### * **Task 2**
+Text the predefined message to the number of the selected party.
 #### **Story #4: Validate input for when info is changed on the view/edit pop-up window**
 ##### * **Task 1**
 change functions in the create reservation and waitlist party pop-ups to validate the phone number input
@@ -148,6 +152,11 @@ implement an onDismiss listener in the main activity and add to the datepicker d
 ##### * **Task 2**
 after the date picker at the top dismisses the appropriate popup will show up based on the date selected using the onDismiss listener, if it is the same as the current day it will inform the user with a toast saying "Current Day".
 
+#### **Story #11: Future Pop-up**
+##### * **Task 1**
+Create a Scrollable ListView for the Future pop-up.
+##### * **Task 2**
+Create a Menu on Click for options View and Cancel.
 #### **Story #13: Create pop-up for seating a walk-in party**
 ##### * **Task 1**
 Create a new menu option when the user taps the 'create new' button that gives the option to create a new walk-in party. Create and style a new pop-up window that is called when the user selects the 'walk-in' option that will prompt the user to enter the number of people in the party, or cancel the activity.
@@ -161,7 +170,9 @@ Add the selected amount of people to the cover
 #### Story #15: Change menu options for reservation and waitlist parties**
 ##### * **Task 1**
 Create two new menu resource files, adding 'Here' option for reservations and 'Text' option for waitlist parties. In the main interface change the menu called for reservations to the new reservation one and do the same thing for the waitlist parties. Add to reservation switch statement an option for 'Here' and add to the waitlist switch statement an option for 'Text'
-
+#### **Story #18: Add documentation to Github**
+##### * **Task 1**
+Create the ReadMe.md and License.md files
 ### **Bug  S Q U A S H**
 * Keep track of any bugs here
 
@@ -184,13 +195,13 @@ Create two new menu resource files, adding 'Here' option for reservations and 'T
 | Michael | Story 9 - Task 1| 3 | 3 |
 | Michael | Story 9 - Task 2| 2 | 2 |
 | Michael | Story 10 - Task 1| 1 |1 |
-| Hadi | Story 11 | 5 | 5 |
+| Hadi | Story 11 | 5 | 3 |
 | Fernando | Story 12 | 8 | 8 |
 | Bella | Story 13 - Task 1 | 2 | 2 |
 | Michael | Story 14 - Task 1| 2 | 2 |
 | Bella | Story 15 - Task 1 | 1 | 1 |
 | Fernando | Story 16 | 5 | 5 |
 | Bella | Story 17 | 2 | 2 |
-| Hadi | Story 20 | 2 | 2 |
+| Hadi | Story 18 | 2 | 3 |
 | Michael | Story 19 | 1 | 1 |
 | Bella | Refactoring | 4 | 4 |

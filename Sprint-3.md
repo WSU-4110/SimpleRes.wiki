@@ -99,7 +99,7 @@ Story #16 : Display completed covers in lower right corner
 
 Story #17 (Bella): Checkboxes are not clickable and only change when user hits 'here' or 'text' on the dropdown menu
 
-Story #18 (Hadi): Add documentation to GitHub page (readme.md)
+Story #18 (Hadi): Add documentation to GitHub page (readme.md & Installation.md)
 
 Story #19 (Michael): Make a toast when text button is here that says 'Texted {party name}' 
  
@@ -172,7 +172,7 @@ Add the selected amount of people to the cover
 Create two new menu resource files, adding 'Here' option for reservations and 'Text' option for waitlist parties. In the main interface change the menu called for reservations to the new reservation one and do the same thing for the waitlist parties. Add to reservation switch statement an option for 'Here' and add to the waitlist switch statement an option for 'Text'
 #### **Story #18: Add documentation to Github**
 ##### * **Task 1**
-Create the ReadMe.md and License.md files
+Create the ReadMe.md, Installation.md and License.md files
 ### **Bug  S Q U A S H**
 * Keep track of any bugs here
 
